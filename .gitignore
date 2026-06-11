@@ -1,0 +1,6 @@
+# never commit filled-in secrets or local state
+*.env
+state.env
+.wrangler/
+node_modules/
+.omc/
